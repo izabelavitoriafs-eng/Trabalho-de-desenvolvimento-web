@@ -52,7 +52,7 @@ function validarSenha() {
     const valor = senha.value;
     const temTamanho = valor.length >= 6;
     const temMaiuscula = /[A-Z]/.test(valor);
-    const temEspecial = /[^A-Za-z0-9#$%@]/.test(valor);
+    const temEspecial = /[^A-Za-z0-9]/.test(valor);
 
     if (!temTamanho || !temMaiuscula || !temEspecial) {
         erro(senha, "Mínimo 6 caracteres, 1 maiúscula e 1 especial");
