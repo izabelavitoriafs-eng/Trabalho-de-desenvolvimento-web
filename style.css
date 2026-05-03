@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.logo {
+    width: 1000px;
+}
+
+body {
+    background: linear-gradient(135deg, #a6c4f8, #19449b); 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    width: 1100px;   
+    height: 610px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+    max-width: 1000px;
+}
+
+.left {
+    width: 40%;
+    background: linear-gradient(135deg, #0a1f44, #204ba1);
+    color: white;
+    padding: 50px;
+    border-radius: 15px 0 0 15px;
+    position: relative;
+}
+
+.img {
+    position: absolute;
+    bottom: 450px;
+    left: 150px;
+    width: 100px;
+    height: 100px;
+}
+
+.img2 {
+    position: absolute;
+    bottom: -10px;
+    left:  60px;
+    width: 250px;
+}
+
+.img3 {
+    position: absolute;
+    bottom: 125px;
+    right: -20px;
+    width: 130px;
+}
+
+.img4 {
+    position: absolute;
+    bottom: 450px;
+    right: 290px;
+    width: 130px;
+}
+
+
+.left h1 {
+    margin-top: 130px;
+    font-size: 35px;
+}
+
+.left span {
+    color: #04d3b7;
+}
+
+.left p {
+    margin-top: 20px;
+}
+
+
+.right {
+   
+    width: 60%;
+    padding: 50px;
+}
+
+.titleRight{ 
+    display: block;
+    text-align: center;
+
+    & h2 {
+        padding: 10px;
+        margin-top: -40px;
+        color: #0368ff;
+        font-size: 30px;
+    }
+
+    & p {
+        padding: 30px;
+        margin-top: -30px;
+    }
+}
+
+
+.input-group {
+    margin-bottom: 10px;
+
+    & input {
+        width: 100%;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #464545;
+        box-sizing: border-box;
+    }
+
+    & .inputsSenha {
+        flex-direction: column;
+        display: flex;
+        width: 100%;
+
+        & #senha{
+            min-width: 0;
+            width:100%;
+        }
+
+    }
+
+    & .flexCheck{
+            width: 100%;
+            flex-direction: row;
+            display: flex;
+            align-items: center;
+            margin-top: 25px;
+            gap: 5px;
+         
+
+            & #verSenha{
+                
+                height: 20px;
+                width: 16px;
+                margin: auto 1%;
+                cursor: pointer;
+                margin-top: 0%;
+            }
+
+            & .textCheck{
+                margin-bottom: -5px;
+                font-size: 14px;    
+                white-space: nowrap; 
+                cursor: pointer;
+                user-select: none;
+            }
+        }
+}
+
+input:focus {
+    outline: none;
+}
+
+.input-group.success input {
+    border: 1px solid green;
+}
+
+.input-group.error input {
+    border: 1px solid red;
+}
+
+small {
+    color: red;
+    font-size: 12px;
+    height: 14px;
+    display: block;
+}
+
+.small1 {
+    color: red;
+    font-size: 12px;
+    height: 14px;
+    display: block;
+    margin-top: -55px;
+    margin-left: -125px;
+}
+
+button {
+    width: 100%;
+    height: 40px;
+    padding: 5px;
+    background: #0368ff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 20px;
+    margin-top: 2px;
+}
+
+button:hover {
+    background: #003f9c;
+    transition: 0.5s;
+}
